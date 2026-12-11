@@ -1,0 +1,3 @@
+# Standard library only. No third-party packages are required.
+# Optional for development:
+# pytest>=7.0
